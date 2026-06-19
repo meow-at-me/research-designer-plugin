@@ -1,0 +1,10 @@
+{
+  "name": "research-designer",
+  "version": "0.1.0",
+  "description": "Design skills for coding agents: project pages, dashboards, eval UIs, posters — motion & 3D included. Point at one spec, get a page that doesn't look like a template.",
+  "author": { "name": "meow-at-me", "url": "https://github.com/meow-at-me" },
+  "homepage": "https://meow-at-me.github.io/research-designer/",
+  "repository": "https://github.com/meow-at-me/research-designer-plugin",
+  "license": "MIT",
+  "keywords": ["design", "frontend", "research", "dashboard", "poster", "annotation", "motion", "webgl"]
+}

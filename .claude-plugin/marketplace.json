@@ -1,0 +1,13 @@
+{
+  "name": "meow-at-me",
+  "owner": { "name": "meow-at-me", "url": "https://github.com/meow-at-me" },
+  "description": "research-designer — design skills for coding agents.",
+  "plugins": [
+    {
+      "name": "research-designer",
+      "source": ".",
+      "description": "Design specs as skills + build/review subagents: project pages, dashboards, eval UIs, posters, motion & 3D.",
+      "license": "MIT"
+    }
+  ]
+}
